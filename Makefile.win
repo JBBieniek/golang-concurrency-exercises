@@ -1,0 +1,69 @@
+# Windows-friendly Makefile for Go Concurrency Lab 200
+#
+# Usage from PowerShell / CMD, assuming GNU Make is installed:
+#   make -f Makefile.win help
+#   make -f Makefile.win list
+#   make -f Makefile.win run-lab LAB=010
+#   make -f Makefile.win run-buggy LAB=001
+#   make -f Makefile.win run-fixed LAB=001
+#   make -f Makefile.win race-lab LAB=010
+#   make -f Makefile.win race-fixed LAB=001
+#
+# If you do not have make on Windows, use:
+#   powershell -ExecutionPolicy Bypass -File scripts\windows.ps1 help
+#   powershell -ExecutionPolicy Bypass -File scripts\windows.ps1 run-lab 010
+
+SHELL := cmd
+PS := powershell -NoProfile -ExecutionPolicy Bypass -Command
+
+.PHONY: help list list-debug fmt compile-labs compile-fixed run-lab run-buggy run-fixed race-lab race-fixed
+
+help:
+	@echo Windows targets:
+	@echo   make -f Makefile.win list                       # list implementation labs
+	@echo   make -f Makefile.win list-debug                 # list debugging/fixing labs
+	@echo   make -f Makefile.win run-lab LAB=001            # run implementation lab by number
+	@echo   make -f Makefile.win run-buggy LAB=001          # run buggy version by number
+	@echo   make -f Makefile.win run-fixed LAB=001          # run fixed version by number
+	@echo   make -f Makefile.win race-lab LAB=001           # run implementation lab with race detector
+	@echo   make -f Makefile.win race-fixed LAB=001         # run fixed debug lab with race detector
+	@echo   make -f Makefile.win compile-labs               # compile all implementation labs
+	@echo   make -f Makefile.win compile-fixed              # compile all fixed debug labs
+	@echo   make -f Makefile.win fmt                        # gofmt all Go code
+	@echo.
+	@echo No make installed? Use scripts\windows.ps1 instead.
+
+list:
+	@$(PS) "Get-ChildItem -Directory labs | Sort-Object Name | ForEach-Object { 'labs/' + $$_.Name }"
+
+list-debug:
+	@$(PS) "Get-ChildItem -Directory debugging | Sort-Object Name | ForEach-Object { 'debugging/' + $$_.Name }"
+
+fmt:
+	@$(PS) "Get-ChildItem -Recurse -Filter *.go | ForEach-Object { gofmt -w $$_.FullName; if ($$LASTEXITCODE -ne 0) { exit $$LASTEXITCODE } }"
+
+compile-labs:
+	@$(PS) "Get-ChildItem -Directory labs | Sort-Object Name | ForEach-Object { Write-Host ('==> labs/' + $$_.Name); go test ('./labs/' + $$_.Name); if ($$LASTEXITCODE -ne 0) { exit $$LASTEXITCODE } }"
+
+compile-fixed:
+	@$(PS) "Get-ChildItem -Directory debugging | Sort-Object Name | ForEach-Object { $$p = './debugging/' + $$_.Name + '/fixed'; Write-Host ('==> ' + $$p); go test $$p; if ($$LASTEXITCODE -ne 0) { exit $$LASTEXITCODE } }"
+
+run-lab:
+	@if "$(LAB)"=="" (echo Usage: make -f Makefile.win run-lab LAB=001 & exit /b 1)
+	@$(PS) "$$d = Get-ChildItem -Directory labs | Where-Object { $$_.Name -like '$(LAB)_*' } | Select-Object -First 1; if (-not $$d) { Write-Error 'No lab $(LAB)'; exit 1 }; $$p = './labs/' + $$d.Name; Write-Host ('==> ' + $$p); go run $$p; exit $$LASTEXITCODE"
+
+race-lab:
+	@if "$(LAB)"=="" (echo Usage: make -f Makefile.win race-lab LAB=001 & exit /b 1)
+	@$(PS) "$$d = Get-ChildItem -Directory labs | Where-Object { $$_.Name -like '$(LAB)_*' } | Select-Object -First 1; if (-not $$d) { Write-Error 'No lab $(LAB)'; exit 1 }; $$p = './labs/' + $$d.Name; Write-Host ('==> race ' + $$p); go run -race $$p; exit $$LASTEXITCODE"
+
+run-buggy:
+	@if "$(LAB)"=="" (echo Usage: make -f Makefile.win run-buggy LAB=001 & exit /b 1)
+	@$(PS) "$$d = Get-ChildItem -Directory debugging | Where-Object { $$_.Name -like '$(LAB)_*' } | Select-Object -First 1; if (-not $$d) { Write-Error 'No debug lab $(LAB)'; exit 1 }; $$p = './debugging/' + $$d.Name + '/buggy'; Write-Host ('==> ' + $$p); go run $$p; exit $$LASTEXITCODE"
+
+run-fixed:
+	@if "$(LAB)"=="" (echo Usage: make -f Makefile.win run-fixed LAB=001 & exit /b 1)
+	@$(PS) "$$d = Get-ChildItem -Directory debugging | Where-Object { $$_.Name -like '$(LAB)_*' } | Select-Object -First 1; if (-not $$d) { Write-Error 'No debug lab $(LAB)'; exit 1 }; $$p = './debugging/' + $$d.Name + '/fixed'; Write-Host ('==> ' + $$p); go run $$p; exit $$LASTEXITCODE"
+
+race-fixed:
+	@if "$(LAB)"=="" (echo Usage: make -f Makefile.win race-fixed LAB=001 & exit /b 1)
+	@$(PS) "$$d = Get-ChildItem -Directory debugging | Where-Object { $$_.Name -like '$(LAB)_*' } | Select-Object -First 1; if (-not $$d) { Write-Error 'No debug lab $(LAB)'; exit 1 }; $$p = './debugging/' + $$d.Name + '/fixed'; Write-Host ('==> race ' + $$p); go run -race $$p; exit $$LASTEXITCODE"

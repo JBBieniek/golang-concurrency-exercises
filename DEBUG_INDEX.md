@@ -1,0 +1,102 @@
+# Debugging/Fixing Lab Index
+
+- [001_waitgroup_add_inside_goroutine](debugging/001_waitgroup_add_inside_goroutine) — Debug Lab 001: WaitGroup Add inside goroutine
+- [002_missing_waitgroup_done_on_early_return](debugging/002_missing_waitgroup_done_on_early_return) — Debug Lab 002: Missing WaitGroup Done on early return
+- [003_unbuffered_send_with_no_receiver](debugging/003_unbuffered_send_with_no_receiver) — Debug Lab 003: Unbuffered send with no receiver
+- [004_range_over_channel_that_is_never_closed](debugging/004_range_over_channel_that_is_never_closed) — Debug Lab 004: Range over channel that is never closed
+- [005_send_on_closed_channel_panic](debugging/005_send_on_closed_channel_panic) — Debug Lab 005: Send on closed channel panic
+- [006_receiver_closes_producer_owned_channel](debugging/006_receiver_closes_producer_owned_channel) — Debug Lab 006: Receiver closes producer-owned channel
+- [007_multiple_goroutines_close_same_channel](debugging/007_multiple_goroutines_close_same_channel) — Debug Lab 007: Multiple goroutines close same channel
+- [008_data_race_on_counter](debugging/008_data_race_on_counter) — Debug Lab 008: Data race on counter
+- [009_concurrent_map_writes](debugging/009_concurrent_map_writes) — Debug Lab 009: Concurrent map writes
+- [010_copied_mutex_by_value_receiver](debugging/010_copied_mutex_by_value_receiver) — Debug Lab 010: Copied mutex by value receiver
+- [011_deferred_unlock_inside_loop](debugging/011_deferred_unlock_inside_loop) — Debug Lab 011: Deferred unlock inside loop
+- [012_rwmutex_upgrade_deadlock](debugging/012_rwmutex_upgrade_deadlock) — Debug Lab 012: RWMutex upgrade deadlock
+- [013_lock_order_inversion](debugging/013_lock_order_inversion) — Debug Lab 013: Lock order inversion
+- [014_nil_channel_blocks_forever](debugging/014_nil_channel_blocks_forever) — Debug Lab 014: Nil channel blocks forever
+- [015_forgotten_context_cancel](debugging/015_forgotten_context_cancel) — Debug Lab 015: Forgotten context cancel
+- [016_worker_ignores_context_cancellation](debugging/016_worker_ignores_context_cancellation) — Debug Lab 016: Worker ignores context cancellation
+- [017_results_channel_never_closed](debugging/017_results_channel_never_closed) — Debug Lab 017: Results channel never closed
+- [018_results_channel_closed_too_early](debugging/018_results_channel_closed_too_early) — Debug Lab 018: Results channel closed too early
+- [019_blocking_send_ignores_cancellation](debugging/019_blocking_send_ignores_cancellation) — Debug Lab 019: Blocking send ignores cancellation
+- [020_semaphore_token_leak](debugging/020_semaphore_token_leak) — Debug Lab 020: Semaphore token leak
+- [021_atomic_and_non_atomic_mixed_access](debugging/021_atomic_and_non_atomic_mixed_access) — Debug Lab 021: Atomic and non-atomic mixed access
+- [022_sync_once_and_panic_behavior](debugging/022_sync_once_and_panic_behavior) — Debug Lab 022: sync.Once and panic behavior
+- [023_sync_cond_wait_without_predicate_loop](debugging/023_sync_cond_wait_without_predicate_loop) — Debug Lab 023: sync.Cond wait without predicate loop
+- [024_panic_path_skips_waitgroup_done](debugging/024_panic_path_skips_waitgroup_done) — Debug Lab 024: Panic path skips WaitGroup Done
+- [025_busy_loop_caused_by_select_default](debugging/025_busy_loop_caused_by_select_default) — Debug Lab 025: Busy loop caused by select default
+- [026_first_result_pattern_leaks_loser_goroutines](debugging/026_first_result_pattern_leaks_loser_goroutines) — Debug Lab 026: First-result pattern leaks loser goroutines
+- [027_using_len_channel_for_correctness](debugging/027_using_len_channel_for_correctness) — Debug Lab 027: Using len(channel) for correctness
+- [028_shared_slice_append_race](debugging/028_shared_slice_append_race) — Debug Lab 028: Shared slice append race
+- [029_waitgroup_add_inside_goroutine_variant_2](debugging/029_waitgroup_add_inside_goroutine_variant_2) — Debug Lab 029: WaitGroup Add inside goroutine variant 2
+- [030_missing_waitgroup_done_on_early_return_variant_2](debugging/030_missing_waitgroup_done_on_early_return_variant_2) — Debug Lab 030: Missing WaitGroup Done on early return variant 2
+- [031_unbuffered_send_with_no_receiver_variant_2](debugging/031_unbuffered_send_with_no_receiver_variant_2) — Debug Lab 031: Unbuffered send with no receiver variant 2
+- [032_range_over_channel_that_is_never_closed_variant_2](debugging/032_range_over_channel_that_is_never_closed_variant_2) — Debug Lab 032: Range over channel that is never closed variant 2
+- [033_send_on_closed_channel_panic_variant_2](debugging/033_send_on_closed_channel_panic_variant_2) — Debug Lab 033: Send on closed channel panic variant 2
+- [034_receiver_closes_producer_owned_channel_variant_2](debugging/034_receiver_closes_producer_owned_channel_variant_2) — Debug Lab 034: Receiver closes producer-owned channel variant 2
+- [035_multiple_goroutines_close_same_channel_variant_2](debugging/035_multiple_goroutines_close_same_channel_variant_2) — Debug Lab 035: Multiple goroutines close same channel variant 2
+- [036_data_race_on_counter_variant_2](debugging/036_data_race_on_counter_variant_2) — Debug Lab 036: Data race on counter variant 2
+- [037_concurrent_map_writes_variant_2](debugging/037_concurrent_map_writes_variant_2) — Debug Lab 037: Concurrent map writes variant 2
+- [038_copied_mutex_by_value_receiver_variant_2](debugging/038_copied_mutex_by_value_receiver_variant_2) — Debug Lab 038: Copied mutex by value receiver variant 2
+- [039_deferred_unlock_inside_loop_variant_2](debugging/039_deferred_unlock_inside_loop_variant_2) — Debug Lab 039: Deferred unlock inside loop variant 2
+- [040_rwmutex_upgrade_deadlock_variant_2](debugging/040_rwmutex_upgrade_deadlock_variant_2) — Debug Lab 040: RWMutex upgrade deadlock variant 2
+- [041_lock_order_inversion_variant_2](debugging/041_lock_order_inversion_variant_2) — Debug Lab 041: Lock order inversion variant 2
+- [042_nil_channel_blocks_forever_variant_2](debugging/042_nil_channel_blocks_forever_variant_2) — Debug Lab 042: Nil channel blocks forever variant 2
+- [043_forgotten_context_cancel_variant_2](debugging/043_forgotten_context_cancel_variant_2) — Debug Lab 043: Forgotten context cancel variant 2
+- [044_worker_ignores_context_cancellation_variant_2](debugging/044_worker_ignores_context_cancellation_variant_2) — Debug Lab 044: Worker ignores context cancellation variant 2
+- [045_results_channel_never_closed_variant_2](debugging/045_results_channel_never_closed_variant_2) — Debug Lab 045: Results channel never closed variant 2
+- [046_results_channel_closed_too_early_variant_2](debugging/046_results_channel_closed_too_early_variant_2) — Debug Lab 046: Results channel closed too early variant 2
+- [047_blocking_send_ignores_cancellation_variant_2](debugging/047_blocking_send_ignores_cancellation_variant_2) — Debug Lab 047: Blocking send ignores cancellation variant 2
+- [048_semaphore_token_leak_variant_2](debugging/048_semaphore_token_leak_variant_2) — Debug Lab 048: Semaphore token leak variant 2
+- [049_atomic_and_non_atomic_mixed_access_variant_2](debugging/049_atomic_and_non_atomic_mixed_access_variant_2) — Debug Lab 049: Atomic and non-atomic mixed access variant 2
+- [050_sync_once_and_panic_behavior_variant_2](debugging/050_sync_once_and_panic_behavior_variant_2) — Debug Lab 050: sync.Once and panic behavior variant 2
+- [051_sync_cond_wait_without_predicate_loop_variant_2](debugging/051_sync_cond_wait_without_predicate_loop_variant_2) — Debug Lab 051: sync.Cond wait without predicate loop variant 2
+- [052_panic_path_skips_waitgroup_done_variant_2](debugging/052_panic_path_skips_waitgroup_done_variant_2) — Debug Lab 052: Panic path skips WaitGroup Done variant 2
+- [053_busy_loop_caused_by_select_default_variant_2](debugging/053_busy_loop_caused_by_select_default_variant_2) — Debug Lab 053: Busy loop caused by select default variant 2
+- [054_first_result_pattern_leaks_loser_goroutines_variant_2](debugging/054_first_result_pattern_leaks_loser_goroutines_variant_2) — Debug Lab 054: First-result pattern leaks loser goroutines variant 2
+- [055_using_len_channel_for_correctness_variant_2](debugging/055_using_len_channel_for_correctness_variant_2) — Debug Lab 055: Using len(channel) for correctness variant 2
+- [056_shared_slice_append_race_variant_2](debugging/056_shared_slice_append_race_variant_2) — Debug Lab 056: Shared slice append race variant 2
+- [057_waitgroup_add_inside_goroutine_variant_3](debugging/057_waitgroup_add_inside_goroutine_variant_3) — Debug Lab 057: WaitGroup Add inside goroutine variant 3
+- [058_missing_waitgroup_done_on_early_return_variant_3](debugging/058_missing_waitgroup_done_on_early_return_variant_3) — Debug Lab 058: Missing WaitGroup Done on early return variant 3
+- [059_unbuffered_send_with_no_receiver_variant_3](debugging/059_unbuffered_send_with_no_receiver_variant_3) — Debug Lab 059: Unbuffered send with no receiver variant 3
+- [060_range_over_channel_that_is_never_closed_variant_3](debugging/060_range_over_channel_that_is_never_closed_variant_3) — Debug Lab 060: Range over channel that is never closed variant 3
+- [061_send_on_closed_channel_panic_variant_3](debugging/061_send_on_closed_channel_panic_variant_3) — Debug Lab 061: Send on closed channel panic variant 3
+- [062_receiver_closes_producer_owned_channel_variant_3](debugging/062_receiver_closes_producer_owned_channel_variant_3) — Debug Lab 062: Receiver closes producer-owned channel variant 3
+- [063_multiple_goroutines_close_same_channel_variant_3](debugging/063_multiple_goroutines_close_same_channel_variant_3) — Debug Lab 063: Multiple goroutines close same channel variant 3
+- [064_data_race_on_counter_variant_3](debugging/064_data_race_on_counter_variant_3) — Debug Lab 064: Data race on counter variant 3
+- [065_concurrent_map_writes_variant_3](debugging/065_concurrent_map_writes_variant_3) — Debug Lab 065: Concurrent map writes variant 3
+- [066_copied_mutex_by_value_receiver_variant_3](debugging/066_copied_mutex_by_value_receiver_variant_3) — Debug Lab 066: Copied mutex by value receiver variant 3
+- [067_deferred_unlock_inside_loop_variant_3](debugging/067_deferred_unlock_inside_loop_variant_3) — Debug Lab 067: Deferred unlock inside loop variant 3
+- [068_rwmutex_upgrade_deadlock_variant_3](debugging/068_rwmutex_upgrade_deadlock_variant_3) — Debug Lab 068: RWMutex upgrade deadlock variant 3
+- [069_lock_order_inversion_variant_3](debugging/069_lock_order_inversion_variant_3) — Debug Lab 069: Lock order inversion variant 3
+- [070_nil_channel_blocks_forever_variant_3](debugging/070_nil_channel_blocks_forever_variant_3) — Debug Lab 070: Nil channel blocks forever variant 3
+- [071_forgotten_context_cancel_variant_3](debugging/071_forgotten_context_cancel_variant_3) — Debug Lab 071: Forgotten context cancel variant 3
+- [072_worker_ignores_context_cancellation_variant_3](debugging/072_worker_ignores_context_cancellation_variant_3) — Debug Lab 072: Worker ignores context cancellation variant 3
+- [073_results_channel_never_closed_variant_3](debugging/073_results_channel_never_closed_variant_3) — Debug Lab 073: Results channel never closed variant 3
+- [074_results_channel_closed_too_early_variant_3](debugging/074_results_channel_closed_too_early_variant_3) — Debug Lab 074: Results channel closed too early variant 3
+- [075_blocking_send_ignores_cancellation_variant_3](debugging/075_blocking_send_ignores_cancellation_variant_3) — Debug Lab 075: Blocking send ignores cancellation variant 3
+- [076_semaphore_token_leak_variant_3](debugging/076_semaphore_token_leak_variant_3) — Debug Lab 076: Semaphore token leak variant 3
+- [077_atomic_and_non_atomic_mixed_access_variant_3](debugging/077_atomic_and_non_atomic_mixed_access_variant_3) — Debug Lab 077: Atomic and non-atomic mixed access variant 3
+- [078_sync_once_and_panic_behavior_variant_3](debugging/078_sync_once_and_panic_behavior_variant_3) — Debug Lab 078: sync.Once and panic behavior variant 3
+- [079_sync_cond_wait_without_predicate_loop_variant_3](debugging/079_sync_cond_wait_without_predicate_loop_variant_3) — Debug Lab 079: sync.Cond wait without predicate loop variant 3
+- [080_panic_path_skips_waitgroup_done_variant_3](debugging/080_panic_path_skips_waitgroup_done_variant_3) — Debug Lab 080: Panic path skips WaitGroup Done variant 3
+- [081_busy_loop_caused_by_select_default_variant_3](debugging/081_busy_loop_caused_by_select_default_variant_3) — Debug Lab 081: Busy loop caused by select default variant 3
+- [082_first_result_pattern_leaks_loser_goroutines_variant_3](debugging/082_first_result_pattern_leaks_loser_goroutines_variant_3) — Debug Lab 082: First-result pattern leaks loser goroutines variant 3
+- [083_using_len_channel_for_correctness_variant_3](debugging/083_using_len_channel_for_correctness_variant_3) — Debug Lab 083: Using len(channel) for correctness variant 3
+- [084_shared_slice_append_race_variant_3](debugging/084_shared_slice_append_race_variant_3) — Debug Lab 084: Shared slice append race variant 3
+- [085_waitgroup_add_inside_goroutine_variant_4](debugging/085_waitgroup_add_inside_goroutine_variant_4) — Debug Lab 085: WaitGroup Add inside goroutine variant 4
+- [086_missing_waitgroup_done_on_early_return_variant_4](debugging/086_missing_waitgroup_done_on_early_return_variant_4) — Debug Lab 086: Missing WaitGroup Done on early return variant 4
+- [087_unbuffered_send_with_no_receiver_variant_4](debugging/087_unbuffered_send_with_no_receiver_variant_4) — Debug Lab 087: Unbuffered send with no receiver variant 4
+- [088_range_over_channel_that_is_never_closed_variant_4](debugging/088_range_over_channel_that_is_never_closed_variant_4) — Debug Lab 088: Range over channel that is never closed variant 4
+- [089_send_on_closed_channel_panic_variant_4](debugging/089_send_on_closed_channel_panic_variant_4) — Debug Lab 089: Send on closed channel panic variant 4
+- [090_receiver_closes_producer_owned_channel_variant_4](debugging/090_receiver_closes_producer_owned_channel_variant_4) — Debug Lab 090: Receiver closes producer-owned channel variant 4
+- [091_multiple_goroutines_close_same_channel_variant_4](debugging/091_multiple_goroutines_close_same_channel_variant_4) — Debug Lab 091: Multiple goroutines close same channel variant 4
+- [092_data_race_on_counter_variant_4](debugging/092_data_race_on_counter_variant_4) — Debug Lab 092: Data race on counter variant 4
+- [093_concurrent_map_writes_variant_4](debugging/093_concurrent_map_writes_variant_4) — Debug Lab 093: Concurrent map writes variant 4
+- [094_copied_mutex_by_value_receiver_variant_4](debugging/094_copied_mutex_by_value_receiver_variant_4) — Debug Lab 094: Copied mutex by value receiver variant 4
+- [095_deferred_unlock_inside_loop_variant_4](debugging/095_deferred_unlock_inside_loop_variant_4) — Debug Lab 095: Deferred unlock inside loop variant 4
+- [096_rwmutex_upgrade_deadlock_variant_4](debugging/096_rwmutex_upgrade_deadlock_variant_4) — Debug Lab 096: RWMutex upgrade deadlock variant 4
+- [097_lock_order_inversion_variant_4](debugging/097_lock_order_inversion_variant_4) — Debug Lab 097: Lock order inversion variant 4
+- [098_nil_channel_blocks_forever_variant_4](debugging/098_nil_channel_blocks_forever_variant_4) — Debug Lab 098: Nil channel blocks forever variant 4
+- [099_forgotten_context_cancel_variant_4](debugging/099_forgotten_context_cancel_variant_4) — Debug Lab 099: Forgotten context cancel variant 4
+- [100_worker_ignores_context_cancellation_variant_4](debugging/100_worker_ignores_context_cancellation_variant_4) — Debug Lab 100: Worker ignores context cancellation variant 4

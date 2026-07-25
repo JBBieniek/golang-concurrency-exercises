@@ -1,0 +1,102 @@
+# Implementation Lab Index
+
+- [001_done_channel_completion](labs/001_done_channel_completion) — Lab 001: Done channel completion
+- [002_waitgroup_fan_out_lifecycle](labs/002_waitgroup_fan_out_lifecycle) — Lab 002: WaitGroup fan-out lifecycle
+- [003_unbuffered_channel_rendezvous](labs/003_unbuffered_channel_rendezvous) — Lab 003: Unbuffered channel rendezvous
+- [004_buffered_channel_backpressure](labs/004_buffered_channel_backpressure) — Lab 004: Buffered channel backpressure
+- [005_channel_ownership_and_close_discipline](labs/005_channel_ownership_and_close_discipline) — Lab 005: Channel ownership and close discipline
+- [006_select_timeout_around_slow_work](labs/006_select_timeout_around_slow_work) — Lab 006: Select timeout around slow work
+- [007_non_blocking_select_with_default](labs/007_non_blocking_select_with_default) — Lab 007: Non-blocking select with default
+- [008_disable_select_cases_with_nil_channels](labs/008_disable_select_cases_with_nil_channels) — Lab 008: Disable select cases with nil channels
+- [009_ticker_lifecycle_and_stop](labs/009_ticker_lifecycle_and_stop) — Lab 009: Ticker lifecycle and stop
+- [010_fixed_worker_pool](labs/010_fixed_worker_pool) — Lab 010: Fixed worker pool
+- [011_worker_pool_preserving_input_order](labs/011_worker_pool_preserving_input_order) — Lab 011: Worker pool preserving input order
+- [012_bounded_concurrency_with_channel_semaphore](labs/012_bounded_concurrency_with_channel_semaphore) — Lab 012: Bounded concurrency with channel semaphore
+- [013_simple_ticker_rate_limiter](labs/013_simple_ticker_rate_limiter) — Lab 013: Simple ticker rate limiter
+- [014_token_bucket_rate_limiter](labs/014_token_bucket_rate_limiter) — Lab 014: Token bucket rate limiter
+- [015_fan_in_merge](labs/015_fan_in_merge) — Lab 015: Fan-in merge
+- [016_three_stage_pipeline](labs/016_three_stage_pipeline) — Lab 016: Three-stage pipeline
+- [017_pipeline_with_early_cancellation](labs/017_pipeline_with_early_cancellation) — Lab 017: Pipeline with early cancellation
+- [018_tee_one_stream_into_two_outputs](labs/018_tee_one_stream_into_two_outputs) — Lab 018: Tee one stream into two outputs
+- [019_or_done_wrapper_for_cancellation](labs/019_or_done_wrapper_for_cancellation) — Lab 019: Or-done wrapper for cancellation
+- [020_mutex_protected_counter](labs/020_mutex_protected_counter) — Lab 020: Mutex-protected counter
+- [021_rwmutex_read_heavy_cache](labs/021_rwmutex_read_heavy_cache) — Lab 021: RWMutex read-heavy cache
+- [022_atomic_counter](labs/022_atomic_counter) — Lab 022: Atomic counter
+- [023_sync_map_basics](labs/023_sync_map_basics) — Lab 023: sync.Map basics
+- [024_sync_once_one_time_initialization](labs/024_sync_once_one_time_initialization) — Lab 024: sync.Once one-time initialization
+- [025_sync_cond_blocking_queue](labs/025_sync_cond_blocking_queue) — Lab 025: sync.Cond blocking queue
+- [026_sync_pool_reusable_buffers](labs/026_sync_pool_reusable_buffers) — Lab 026: sync.Pool reusable buffers
+- [027_context_cancellation_loop](labs/027_context_cancellation_loop) — Lab 027: Context cancellation loop
+- [028_context_timeout_around_operation](labs/028_context_timeout_around_operation) — Lab 028: Context timeout around operation
+- [029_fail_fast_worker_pool](labs/029_fail_fast_worker_pool) — Lab 029: Fail-fast worker pool
+- [030_first_success_wins_and_cancels_the_rest](labs/030_first_success_wins_and_cancels_the_rest) — Lab 030: First success wins and cancels the rest
+- [031_batch_by_size_or_timeout](labs/031_batch_by_size_or_timeout) — Lab 031: Batch by size or timeout
+- [032_single_goroutine_metrics_aggregator](labs/032_single_goroutine_metrics_aggregator) — Lab 032: Single-goroutine metrics aggregator
+- [033_actor_style_counter_mailbox](labs/033_actor_style_counter_mailbox) — Lab 033: Actor-style counter mailbox
+- [034_future_promise_abstraction](labs/034_future_promise_abstraction) — Lab 034: Future / promise abstraction
+- [035_countdown_latch](labs/035_countdown_latch) — Lab 035: Countdown latch
+- [036_cyclic_barrier_with_cond](labs/036_cyclic_barrier_with_cond) — Lab 036: Cyclic barrier with Cond
+- [037_blocking_queue_with_cond](labs/037_blocking_queue_with_cond) — Lab 037: Blocking queue with Cond
+- [038_custom_semaphore_type](labs/038_custom_semaphore_type) — Lab 038: Custom semaphore type
+- [039_simple_pub_sub_bus](labs/039_simple_pub_sub_bus) — Lab 039: Simple pub/sub bus
+- [040_priority_queue_scheduler_skeleton](labs/040_priority_queue_scheduler_skeleton) — Lab 040: Priority queue scheduler skeleton
+- [041_sharded_map_for_reduced_lock_contention](labs/041_sharded_map_for_reduced_lock_contention) — Lab 041: Sharded map for reduced lock contention
+- [042_lock_free_treiber_stack_with_atomic_pointer](labs/042_lock_free_treiber_stack_with_atomic_pointer) — Lab 042: Lock-free Treiber stack with atomic pointer
+- [043_lock_free_michael_scott_style_queue](labs/043_lock_free_michael_scott_style_queue) — Lab 043: Lock-free Michael-Scott style queue
+- [044_errgroup_like_task_group](labs/044_errgroup_like_task_group) — Lab 044: Errgroup-like task group
+- [045_singleflight_style_duplicate_suppression](labs/045_singleflight_style_duplicate_suppression) — Lab 045: Singleflight-style duplicate suppression
+- [046_async_logger_with_graceful_close](labs/046_async_logger_with_graceful_close) — Lab 046: Async logger with graceful close
+- [047_metrics_collector_goroutine](labs/047_metrics_collector_goroutine) — Lab 047: Metrics collector goroutine
+- [048_simple_dependency_scheduler](labs/048_simple_dependency_scheduler) — Lab 048: Simple dependency scheduler
+- [049_mini_node_validation_simulator](labs/049_mini_node_validation_simulator) — Lab 049: Mini node validation simulator
+- [050_worker_pool_for_benchmark_jobs](labs/050_worker_pool_for_benchmark_jobs) — Lab 050: Worker pool for benchmark jobs
+- [051_ordered_results_for_concurrent_api_calls](labs/051_ordered_results_for_concurrent_api_calls) — Lab 051: Ordered results for concurrent API calls
+- [052_cancel_all_checks_after_first_validation_error](labs/052_cancel_all_checks_after_first_validation_error) — Lab 052: Cancel all checks after first validation error
+- [053_per_operation_timeout_budget](labs/053_per_operation_timeout_budget) — Lab 053: Per-operation timeout budget
+- [054_semaphore_for_limiting_node_probes](labs/054_semaphore_for_limiting_node_probes) — Lab 054: Semaphore for limiting node probes
+- [055_merge_worker_result_streams](labs/055_merge_worker_result_streams) — Lab 055: Merge worker result streams
+- [056_cancelable_telemetry_pipeline](labs/056_cancelable_telemetry_pipeline) — Lab 056: Cancelable telemetry pipeline
+- [057_batch_telemetry_events_by_time_or_count](labs/057_batch_telemetry_events_by_time_or_count) — Lab 057: Batch telemetry events by time or count
+- [058_aggregate_health_events_by_key](labs/058_aggregate_health_events_by_key) — Lab 058: Aggregate health events by key
+- [059_actor_owned_state_instead_of_mutex](labs/059_actor_owned_state_instead_of_mutex) — Lab 059: Actor-owned state instead of mutex
+- [060_lock_around_shared_resource_usage](labs/060_lock_around_shared_resource_usage) — Lab 060: Lock around shared resource usage
+- [061_concurrent_config_cache](labs/061_concurrent_config_cache) — Lab 061: Concurrent config cache
+- [062_concurrent_lookup_table_tradeoffs](labs/062_concurrent_lookup_table_tradeoffs) — Lab 062: Concurrent lookup table tradeoffs
+- [063_blocking_queue_with_condition_variable](labs/063_blocking_queue_with_condition_variable) — Lab 063: Blocking queue with condition variable
+- [064_async_result_object](labs/064_async_result_object) — Lab 064: Async result object
+- [065_wait_until_n_services_are_ready](labs/065_wait_until_n_services_are_ready) — Lab 065: Wait until N services are ready
+- [066_phase_barrier_for_repeated_rounds](labs/066_phase_barrier_for_repeated_rounds) — Lab 066: Phase barrier for repeated rounds
+- [067_acquire_release_concurrency_token](labs/067_acquire_release_concurrency_token) — Lab 067: Acquire/release concurrency token
+- [068_broadcast_cluster_status_updates](labs/068_broadcast_cluster_status_updates) — Lab 068: Broadcast cluster status updates
+- [069_prioritized_test_scheduling](labs/069_prioritized_test_scheduling) — Lab 069: Prioritized test scheduling
+- [070_concurrent_histogram_with_shards](labs/070_concurrent_histogram_with_shards) — Lab 070: Concurrent histogram with shards
+- [071_cas_stack_under_contention](labs/071_cas_stack_under_contention) — Lab 071: CAS stack under contention
+- [072_cas_queue_under_contention](labs/072_cas_queue_under_contention) — Lab 072: CAS queue under contention
+- [073_task_group_with_first_error](labs/073_task_group_with_first_error) — Lab 073: Task group with first error
+- [074_deduplicate_identical_expensive_calls](labs/074_deduplicate_identical_expensive_calls) — Lab 074: Deduplicate identical expensive calls
+- [075_non_blocking_ish_logger_mailbox](labs/075_non_blocking_ish_logger_mailbox) — Lab 075: Non-blocking-ish logger mailbox
+- [076_channel_owned_aggregation_map](labs/076_channel_owned_aggregation_map) — Lab 076: Channel-owned aggregation map
+- [077_topological_run_order](labs/077_topological_run_order) — Lab 077: Topological run order
+- [078_fleet_validation_worker_pool](labs/078_fleet_validation_worker_pool) — Lab 078: Fleet validation worker pool
+- [079_burst_friendly_rate_limiter](labs/079_burst_friendly_rate_limiter) — Lab 079: Burst-friendly rate limiter
+- [080_steady_rate_limiter](labs/080_steady_rate_limiter) — Lab 080: Steady rate limiter
+- [081_timeout_waiting_for_channel_receive](labs/081_timeout_waiting_for_channel_receive) — Lab 081: Timeout waiting for channel receive
+- [082_try_send_try_receive_style_select](labs/082_try_send_try_receive_style_select) — Lab 082: Try-send / try-receive style select
+- [083_nil_channel_state_machine](labs/083_nil_channel_state_machine) — Lab 083: Nil channel state machine
+- [084_periodic_heartbeat_and_shutdown](labs/084_periodic_heartbeat_and_shutdown) — Lab 084: Periodic heartbeat and shutdown
+- [085_prevent_goroutine_leak_when_consumer_stops](labs/085_prevent_goroutine_leak_when_consumer_stops) — Lab 085: Prevent goroutine leak when consumer stops
+- [086_duplicate_result_stream_to_log_and_consumer](labs/086_duplicate_result_stream_to_log_and_consumer) — Lab 086: Duplicate result stream to log and consumer
+- [087_cpu_style_transformation_pipeline](labs/087_cpu_style_transformation_pipeline) — Lab 087: CPU-style transformation pipeline
+- [088_backpressure_experiment_with_slow_consumer](labs/088_backpressure_experiment_with_slow_consumer) — Lab 088: Backpressure experiment with slow consumer
+- [089_handshake_synchronization](labs/089_handshake_synchronization) — Lab 089: Handshake synchronization
+- [090_producer_closes_consumers_range](labs/090_producer_closes_consumers_range) — Lab 090: Producer closes, consumers range
+- [091_lifecycle_wait_for_launched_goroutines](labs/091_lifecycle_wait_for_launched_goroutines) — Lab 091: Lifecycle wait for launched goroutines
+- [092_one_shot_broadcast_via_close](labs/092_one_shot_broadcast_via_close) — Lab 092: One-shot broadcast via close
+- [093_reusable_scratch_buffer_pool](labs/093_reusable_scratch_buffer_pool) — Lab 093: Reusable scratch buffer pool
+- [094_atomic_metrics_counter](labs/094_atomic_metrics_counter) — Lab 094: Atomic metrics counter
+- [095_sharded_metric_counter](labs/095_sharded_metric_counter) — Lab 095: Sharded metric counter
+- [096_race_multiple_backends_use_first_response](labs/096_race_multiple_backends_use_first_response) — Lab 096: Race multiple backends, use first response
+- [097_coalesce_small_writes_into_batches](labs/097_coalesce_small_writes_into_batches) — Lab 097: Coalesce small writes into batches
+- [098_gpu_node_qualification_toy_platform](labs/098_gpu_node_qualification_toy_platform) — Lab 098: GPU node qualification toy platform
+- [099_structured_task_group_from_primitives](labs/099_structured_task_group_from_primitives) — Lab 099: Structured task group from primitives
+- [100_singleflight_cache_stampede_prevention](labs/100_singleflight_cache_stampede_prevention) — Lab 100: Singleflight cache stampede prevention
